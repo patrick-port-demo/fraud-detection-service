@@ -1,0 +1,12 @@
+{
+  "name": "fraud-detection-service",
+  "version": "1.0.0",
+  "description": "Demo service",
+  "private": true,
+  "dependencies": {
+    "lodash": "4.17.11",
+    "axios": "0.21.1",
+    "minimist": "1.2.0",
+    "node-fetch": "2.6.0"
+  }
+}
